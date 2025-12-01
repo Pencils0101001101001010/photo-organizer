@@ -1,0 +1,7 @@
+{
+  "name": "photo-organizer",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
